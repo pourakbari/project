@@ -1,3 +1,3 @@
-// Supabase public client configuration. The publishable key is intended for browser use with RLS enabled.
-export const SUPABASE_URL = 'YOUR_SUPABASE_PROJECT_URL';
-export const SUPABASE_PUBLISHABLE_KEY = 'YOUR_SUPABASE_PUBLISHABLE_KEY';
+// کلید عمومی Supabase برای استفاده در مرورگر؛ امنیت با RLS اعمال می‌شود.
+export const SUPABASE_URL = 'https://knbneboxvybxpmeareqa.supabase.co';
+export const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_STSM1rA-KZS-LtFYze4k4g_o5Sf-Uws';
